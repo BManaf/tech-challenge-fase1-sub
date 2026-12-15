@@ -1,11 +1,10 @@
 # Previsão de preços de imóveis com regressão
 
-Tech Challenge — **IA para Devs (IADT) · Fase 1 · Substitutiva**
-**Autora:** Bruna Manaf · **RM:** _[preencher]_
+Tech Challenge — Fase 1 · Substitutiva**
 
 Modelos de regressão que preveem o preço de imóveis a partir de localização, tamanho, número de cômodos e quartos, idade e renda da região. O projeto inclui análise exploratória guiada por perguntas, pré-processamento, comparação de quatro modelos e validação estatística (p-valores e intervalos de confiança).
 
-🎥 **Vídeo de apresentação:** _[cole aqui o link do YouTube]_
+🎥 **Vídeo de apresentação:** __
 
 ---
 
