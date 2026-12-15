@@ -1,10 +1,10 @@
 # Previsão de preços de imóveis com regressão
 
-Tech Challenge — Fase 1 · Substitutiva**
+Tech Challenge — Fase 1 · Substitutiva
 
 Modelos de regressão que preveem o preço de imóveis a partir de localização, tamanho, número de cômodos e quartos, idade e renda da região. O projeto inclui análise exploratória guiada por perguntas, pré-processamento, comparação de quatro modelos e validação estatística (p-valores e intervalos de confiança).
 
-🎥 **Vídeo de apresentação:** __
+**Vídeo de apresentação:** __
 
 ---
 
